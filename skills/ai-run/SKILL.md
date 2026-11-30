@@ -40,3 +40,4 @@ ai-run review --bot 动画大师 -i frames/sheet.png < checklist.md
 echo "把 hello 翻成日语，只输出译文" | ai-run fast --bot 调研助手
 ```
 Exit codes: 0 ok（含 build 超时但有可用部分输出的 soft-ok）, 2 = use Gemini web（仅 youtube）, 64 bad args, 65 empty prompt, other = tool error (stderr shown). 66 = `-i` image file not found. log.jsonl 里 review 记为 `tool: claude+agy`（或 `claude+agy-failed`）、`model: opus+gemini-3.8-flash-high`。
+- 视频任务（build）用到 Flow(`gflow`) / Colab(`colab`) 时，prompt 里附 `/home/box/tools/video-clis/CLAUDE_GUIDE.md`；花点数命令只经 `flow-guard`，只用订阅额度。

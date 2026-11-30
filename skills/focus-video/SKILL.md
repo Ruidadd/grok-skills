@@ -30,6 +30,9 @@ Grok 只分派：收需求、交出确认页、调用 `ai-run`、回传路径与
 - Unity：仅当本机已安装且有许可证时，由 Claude Code 调用；未安装则不要安装、不要调用，改用 Blender 或 Remotion。
 - Remotion / HTML + Playwright 仍可用于二维讲解。
 
+## Flow / Colab（2026-11-29）
+只用订阅额度（Claude / agy / Colab Pro CU / Flow 点数），禁一切按量付费与 `colab pay`。电影感 AI 镜头走 Flow（`gflow`，仅经 `/home/box/tools/video-clis/flow-guard`，且确认页含"镜头数×单价"并获用户批准）；GPU 处理走 `colab`（前后查 `colab usage`，必 `colab stop`）。图表/文字用 Remotion，3D 用 Blender。收尾必须跑 `usage-receipt.sh` 出用量回执。全流程：`/home/box/tools/video-clis/WORKFLOW.md`，工具细则：`/home/box/tools/video-clis/CLAUDE_GUIDE.md`。
+
 ## 门禁
 1. 新片必须先过确认页，用户确认后再开工。
 2. 数字/图表只由代码绘制；先 `tokens.json`。

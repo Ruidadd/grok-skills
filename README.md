@@ -1,6 +1,6 @@
 # grok-skills
 
-这是 Ruida 的 Grok Bot skills 备份。2026-11-26 与盒子工作流同步，共 39 个 skill。
+这是 Ruida 的 Grok Bot skills 备份。2026-11-30 与盒子工作流同步，共 39 个 skill。
 
 | 目录 | Skill 名称 | 说明 |
 |---|---|---|
@@ -10,7 +10,7 @@
 | dwarkesh-ai-rnd-avalanche | dwarkesh-ai-rnd-avalanche | 判断或核对 AI 研发自动化、递归自我提升（RSI）和超人级研究员时间线时加载；材料来自 Dwarkesh Patel 2026-11-13 视频文章 |
 | explainer-video-production | explainer-video-production | 制作科普、历史、人物、技术原理或调研类视频（YouTube 16:9 或 Shorts 9:16） |
 | focus-code | focus-code | 写程序、脚本或静态图表时的分流入口：复杂走 Claude build，中等走 Codex code，并带最小验收与熔断 |
-| focus-video | focus-video | 做解说、科普或 Shorts 视频时的总入口：确认、规划、实现、抽帧、跨模型审片，至少两轮修订后交付 |
+| focus-video | focus-video | 做解说/科普/Shorts 等视频时的总入口：确认页→plan→tokens→Claude Code 调 Blender/Remotion/Unity 实现→抽帧→跨模型 review→≥2 轮修订后交付。Grok 只分派，不渲染。 |
 | focus-writing | focus-writing | 长文、简报、公众号和副业文案的写作入口：规划、写作、跨模型审稿后落盘，正文不贴进对话 |
 | getting-started | getting-started | 动画大师 bot 与新主人的第一次对话 |
 | plain-style | plain-style | 少修饰、可核实的写作和视频硬约束与黑名单；写文章、口播或做讲解视频时，交付前必须验收 |
