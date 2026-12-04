@@ -1,10 +1,11 @@
 # grok-skills
 
-这是 Ruida 的 Grok Bot skills 备份。2026-12-03 与盒子工作流同步，共 39 个 skill。
+这是 Ruida 的 Grok Bot skills 备份。2026-12-04 与盒子工作流同步，共 40 个 skill。
 
 | 目录 | Skill 名称 | 说明 |
 |---|---|---|
 | ai-run | ai-run | 把写作、编码、规划、审稿、调研、视频/引擎实现或 Gemini 快任务交给 Claude 或 Gemini 时走共享 ai-run CLI，不要直接调用 claude/agy（Codex 已停用）。build 和 code 用最新 Fable，plan/write/review 用最新 Opus；Claude 额度用尽时 plan/review 退到 Gemini 4 Carbon、write/short 退到 Neon（`--no-fallback` 可关）；research 走 agy OAuth，不调用 gemini CLI |
+| ai-web-design-skills | ai-web-design-skills | 按「10 个设计 Skills」清单，路由到外部专业设计技能库与工作流（反 AI 味、UI/UX、3D 滚动、HTML 幻灯、编辑级图表、整站克隆、Stitch 等），而不是反复改提示词 |
 | builder-intel-getting-started | builder-intel-getting-started | 一线建设者情报 bot 模板导入后，与新主人第一次对话时使用 |
 | codex | Codex 信息图 | 用 Codex 做静态信息图（PNG/SVG）；动效短视频默认改走 Claude，数字只由代码绘制，审图修订后再交付 |
 | dwarkesh-ai-rnd-avalanche | dwarkesh-ai-rnd-avalanche | 判断或核对 AI 研发自动化、递归自我提升（RSI）和超人级研究员时间线时加载；材料来自 Dwarkesh Patel 2026-11-13 视频文章 |
