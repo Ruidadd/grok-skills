@@ -1,6 +1,6 @@
 # grok-skills
 
-这是 Ruida 的 Grok Bot skills 备份。2026-12-05 与盒子工作流同步，共 41 个 skill。
+这是 Ruida 的 Grok Bot skills 备份。2026-12-16 与盒子工作流同步，共 42 个 skill。
 
 | 目录 | Skill 名称 | 说明 |
 |---|---|---|
@@ -15,13 +15,14 @@
 | focus-video | focus-video | 做解说/科普/Shorts 等视频时的总入口：确认页→plan→tokens→Claude Code 调 Blender/Remotion/Unity 实现→抽帧→跨模型 review→≥2 轮修订后交付。Grok 只分派，不渲染。 |
 | focus-writing | focus-writing | 长文、简报、公众号和副业文案的写作入口：规划、写作、跨模型审稿后落盘，正文不贴进对话 |
 | getting-started | getting-started | 动画大师 bot 与新主人的第一次对话 |
+| mckinsey-level-deck | mckinsey-level-deck | 做麦肯锡级别的演示文稿（.pptx）时使用。只规定质量标准，做法交给模型自行判断。 |
 | plain-style | plain-style | 少修饰、可核实的写作和视频硬约束与黑名单；写文章、口播或做讲解视频时，交付前必须验收 |
 | routine-healthcheck | routine-healthcheck | 每周检查各 bot 例行任务的失败、空跑和配额浪费，一切正常则保持沉默 |
 | skill-1791731700276 | 一线建设者动态深度解读 | 对 X 等平台上一线建设者、操盘手、顶级投资人的帖子做深度解读，写成可跨期跟进的投研简报与 HTML 长文 |
 | skill-1791777822743 | 视频深度长文（图文版） | 把 YouTube/视频链接改写成完整独立的中文深度长文（含关键图表），不是简短摘要 |
 | transcript-healthcheck | transcript-healthcheck | 扫描最近一天的 bot 对话，找出反复出现的摩擦并提议修复，没有问题则保持沉默 |
 | visual-quality-pipeline | visual-quality-pipeline | 做图表、信息图或解说/动画视频时，先规划、用代码渲染、看真实帧再修改，然后交付 |
-| youtube-daily-picks | youtube-daily-picks | 从已订阅和未订阅频道生成每日 YouTube 视频推荐（必看 / 没订阅但值得看 / 选看），并把必看加入指定播放列表 |
+| youtube-daily-picks | youtube-daily-picks | 从已订阅和未订阅频道生成每日 YouTube 视频推荐（必看 / 没订阅但值得看 / 选看）。默认不自动加入播放列表，除非用户明确要求。 |
 | aws-wechat-article-assets | aws-wechat-article-assets | 管理公众号业务资料库，并导入主题、配色与字体预设包 |
 | aws-wechat-article-formatting | aws-wechat-article-formatting | 把 Markdown 文稿转成微信可粘贴的 HTML，并切换排版主题 |
 | aws-wechat-article-images | aws-wechat-article-images | 按文章内容生成公众号封面与配图，支持多种画风 |
